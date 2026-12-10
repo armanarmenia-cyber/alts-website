@@ -1,3 +1,6 @@
+# Netlify technical subdomain -> main domain
+https://altsnew.netlify.app/*  https://altsevents.com/:splat  301!
+
 # old site URLs -> new pages
 /buyer-registration              /alts-buyer-registration              301
 /exhibitor-registration          /alts-exhibitor-registration          301
